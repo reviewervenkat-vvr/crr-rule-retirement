@@ -1,0 +1,180 @@
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+                                                                                                                        C:\Users\<user>>cd /d C:\Users\<user>\Downloads\crr_real_experiments\crr_real                                                                                                                                                                   C:\Users\<user>\Downloads\crr_real_experiments\crr_real>powershell -command "Expand-Archive -Force $env:USERPROFILE\Downloads\census_mix.zip ."                                                                                                 Expand-Archive : The path 'C:\Users\<user>\Downloads\census_mix.zip' either does not exist or is not a valid file
+system path.
+At line:1 char:1
++ Expand-Archive -Force $env:USERPROFILE\Downloads\census_mix.zip .
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\<user>\Downloads\census_mix.zip:String) [Expand-Archive], Inv
+   alidOperationException
+    + FullyQualifiedErrorId : ArchiveCmdletPathNotFound,Expand-Archive
+
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>dir run_census_mix.* crr_engine_mix.py summ_mix.pyC:\Users\<user>\Downloads\crr_real_experiments\crr_real
+The filename, directory name, or volume label syntax is incorrect.
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>C:\Users\<user>\Downloads\crr_real_experiments\crr_real
+'C:\Users\<user>\Downloads\crr_real_experiments\crr_real' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>copy C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix\*.* .
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix\crr_engine_mix.py
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix\README_census_mix.txt
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix\run_census_mix.bat
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix\run_census_mix.py
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix\summ_mix.py
+        5 file(s) copied.
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>dir run_census_mix.* crr_engine_mix.py summ_mix.py
+ Volume in drive C has no label.
+ Volume Serial Number is 68EA-7048
+
+ Directory of C:\Users\<user>\Downloads\crr_real_experiments\crr_real
+
+28-11-2026  06:16               709 run_census_mix.bat
+28-11-2026  06:15             8,732 run_census_mix.py
+
+ Directory of C:\Users\<user>\Downloads\crr_real_experiments\crr_real
+
+28-11-2026  06:15             9,639 crr_engine_mix.py
+
+ Directory of C:\Users\<user>\Downloads\crr_real_experiments\crr_real
+
+28-11-2026  06:16               330 summ_mix.py
+               4 File(s)         19,410 bytes
+               0 Dir(s)  44,270,989,312 bytes free
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>run_census_mix.bat
+[coverage_CA2014_CA2018_mixture] loaded A (152676, 12) B (138554, 12) in 91s
+[coverage_CA2014_CA2018_mixture] 15 rules; grid [0.05, 0.1, 0.2, 0.4]; floors [0.8793, 0.8332, 0.7796, 0.8615, 0.834, 0.7788, 0.8463, 0.8131, 0.7958, 0.7414, 0.7418, 0.6917, 0.7036, 0.813, 0.6428]
+[coverage_CA2014_CA2018_mixture] pool A precision [0.9167, 0.8759, 0.8074, 0.8989, 0.8744, 0.7892, 0.9041, 0.8383, 0.8453, 0.801, 0.7894, 0.7484, 0.7593, 0.8214, 0.729]
+[coverage_CA2014_CA2018_mixture] D2a done in 68s
+[coverage_CA2014_CA2018_mixture] D2b done in 59s
+[coverage_CA2014_CA2018_mixture] saved results_census_mix\extra_coverage_CA2014_CA2018_mixture.json, total 220s
+# CRR census extra experiments
+
+## coverage_CA2014_CA2018_mixture
+
+Floors: val (margin 0.0); stream: shift; grid: [0.05, 0.1, 0.2, 0.4]; R = 100, T = 100,000; seed 2026
+
+### D2a
+
+| Method | Runs with a false retirement | Retirements (justified / false) | Before the switch | EE | Recall (degraded rules) | Mean firings to retirement, degraded rules |
+|---|---|---|---|---|---|---|
+| No maintenance | 0.000 [0.000, 0.036] | 0 / 0 | 0 | 1037.0 [1035.9, 1038.2] | 0.000 | 2,199 / 1,638 / 1,733 / 1,611 / 2,551 / 1,727 / 1,783 / 1,645 / 2,132 / 1,042 / 1,636 / 1,520 |
+| CRR Mode A | 0.000 [0.000, 0.036] | 48 / 0 | 0 | 1029.3 [1026.1, 1032.5] | 0.040 | 2,199 / 1,638 / 1,733 / 1,602 / 2,541 / 1,671 / 1,783 / 1,684 / 2,142 / 1,041 / 1,620 / 1,529 |
+| CRR Mode B-F | 0.000 [0.000, 0.036] | 327 / 0 | 0 | 828.1 [811.3, 843.1] | 0.273 | 1,365 / 1,676 / 2,257 / 1,058 / 1,503 / 2,418 / 1,900 / 2,074 / 2,227 / 1,059 / 1,602 / 1,602 |
+| Mixture 1/(s(s+1)) | 0.000 [0.000, 0.036] | 398 / 0 | 0 | 817.0 [800.4, 833.4] | 0.332 | 1,684 / 1,661 / 2,118 / 1,120 / 1,431 / 1,888 / 1,804 / 2,339 / 2,295 / 1,003 / 1,581 / 1,662 |                                                                                                                                                      | Mixture 1/(s ln^2(s+1)) | 0.000 [0.000, 0.036] | 422 / 0 | 0 | 765.1 [747.1, 782.3] | 0.352 | 1,475 / 1,671 / 2,218 / 1,028 / 1,329 / 1,804 / 1,820 / 2,485 / 2,341 / 1,040 / 1,553 / 1,665 |                                                                                                                                                                                                                                                                                                                         Per rule:                                                                                                                                                                                                                                                                                                                                       | Rule | Floor τ | π pool A | π pool B | π B − τ | CRR Mode A: share of D2a runs retired after the switch | CRR Mode A: mean firings after the switch at retirement | CRR Mode B-F: share of D2a runs retired after the switch | CRR Mode B-F: mean firings after the switch at retirement |                                                    |---|---|---|---|---|---|---|---|---|
+| R0 | 0.8793 | 0.9167 | 0.8309 | -0.0484 | 0.000 | — | 0.930 | 1,304 |
+| R1 | 0.8332 | 0.8759 | 0.8329 | -0.0003 | 0.000 | — | 0.000 | — |
+| R2 | 0.7796 | 0.8074 | 0.7307 | -0.0490 | 0.000 | — | 0.140 | 991 |
+| R3 | 0.8615 | 0.8989 | 0.7985 | -0.0630 | 0.060 | 1,482 | 0.690 | 798 |
+| R4 | 0.8340 | 0.8744 | 0.7703 | -0.0638 | 0.070 | 2,401 | 0.840 | 1,246 |
+| R5 | 0.7788 | 0.7892 | 0.7995 | +0.0207 | 0.000 | — | 0.000 | — |
+| R6 | 0.8463 | 0.9041 | 0.8658 | +0.0195 | 0.000 | — | 0.000 | — |
+| R7 | 0.8131 | 0.8383 | 0.7477 | -0.0654 | 0.230 | 1,440 | 0.410 | 1,590 |
+| R8 | 0.7958 | 0.8453 | 0.7338 | -0.0620 | 0.050 | 1,679 | 0.080 | 948 |
+| R9 | 0.7414 | 0.8010 | 0.6984 | -0.0430 | 0.000 | — | 0.000 | — |
+| R10 | 0.7418 | 0.7894 | 0.7292 | -0.0127 | 0.000 | — | 0.000 | — |
+| R11 | 0.6917 | 0.7484 | 0.6075 | -0.0842 | 0.020 | 876 | 0.050 | 852 |
+| R12 | 0.7036 | 0.7593 | 0.7048 | +0.0011 | 0.000 | — | 0.000 | — |
+| R13 | 0.8130 | 0.8214 | 0.7741 | -0.0389 | 0.050 | 1,338 | 0.070 | 1,176 |
+| R14 | 0.6428 | 0.7290 | 0.5715 | -0.0713 | 0.000 | — | 0.060 | 660 |
+
+### D2b (20 orders)
+
+| Method | Runs with a false retirement | Justified | False | Ambiguous | Retired after the switch, by reference label of the rule (below / above / ambiguous) |
+|---|---|---|---|---|---|
+| No maintenance | 0/20 [0.000, 0.168] | 0 | 0 | 0 | 0 / 0 / 0 |
+| CRR Mode A | 0/20 [0.000, 0.168] | 81 | 0 | 0 | 81 / 0 / 0 |
+| CRR Mode B-F | 0/20 [0.000, 0.168] | 78 | 0 | 0 | 78 / 0 / 0 |
+| Mixture 1/(s(s+1)) | 0/20 [0.000, 0.168] | 97 | 0 | 1 | 98 / 0 / 0 |
+| Mixture 1/(s ln^2(s+1)) | 0/20 [0.000, 0.168] | 98 | 0 | 1 | 99 / 0 / 0 |
+
+
+Done. Send the folder results_census_mix and results_census_mix_env.txt.
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>powershell -command "Compress-Archive -Force results_census_mix, results_census_mix_env.txt $env:USERPROFILE\Downloads\census_mix_results.zip"
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>cd /d C:\Users\<user>\Downloads\crr_real_experiments\crr_real
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>powershell -command "Expand-Archive -Force $env:USERPROFILE\Downloads\census_mix2.zip ."
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>copy C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix2\*.* .
+The system cannot find the path specified.
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>copy C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix2\*.* .
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix2\crr_engine_mix.py
+Overwrite .\crr_engine_mix.py? (Yes/No/All): Y
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix2\run_census_mix.py
+Overwrite .\run_census_mix.py? (Yes/No/All): Y
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix2\run_census_mix2.bat
+Overwrite .\run_census_mix2.bat? (Yes/No/All): Y
+C:\Users\<user>\Downloads\crr_real_experiments_v3\census_mix2\summ_mix.py
+Overwrite .\summ_mix.py? (Yes/No/All): All
+        4 file(s) copied.
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>run_census_mix2.bat
+[coverage_CA2014_CA2018_mixture2] loaded A (152676, 12) B (138554, 12) in 77s
+[coverage_CA2014_CA2018_mixture2] 15 rules; grid [0.05, 0.1, 0.2, 0.4]; floors [0.8793, 0.8332, 0.7796, 0.8615, 0.834, 0.7788, 0.8463, 0.8131, 0.7958, 0.7414, 0.7418, 0.6917, 0.7036, 0.813, 0.6428]
+[coverage_CA2014_CA2018_mixture2] pool A precision [0.9167, 0.8759, 0.8074, 0.8989, 0.8744, 0.7892, 0.9041, 0.8383, 0.8453, 0.801, 0.7894, 0.7484, 0.7593, 0.8214, 0.729]
+[coverage_CA2014_CA2018_mixture2] D2a done in 145s
+[coverage_CA2014_CA2018_mixture2] D2b done in 125s
+[coverage_CA2014_CA2018_mixture2] saved results_census_mix2\extra_coverage_CA2014_CA2018_mixture2.json, total 349s
+# CRR census extra experiments
+
+## coverage_CA2014_CA2018_mixture2
+
+Floors: val (margin 0.0); stream: shift; grid: [0.05, 0.1, 0.2, 0.4]; R = 100, T = 100,000; seed 2026
+
+### D2a
+
+| Method | Runs with a false retirement | Retirements (justified / false) | Before the switch | EE | Recall (degraded rules) | Mean firings to retirement, degraded rules |
+|---|---|---|---|---|---|---|
+| No maintenance | 0.000 [0.000, 0.036] | 0 / 0 | 0 | 1037.0 [1035.9, 1038.2] | 0.000 | 2,199 / 1,638 / 1,733 / 1,611 / 2,551 / 1,727 / 1,783 / 1,645 / 2,132 / 1,042 / 1,636 / 1,520 |
+| CRR Mode A | 0.000 [0.000, 0.036] | 48 / 0 | 0 | 1029.3 [1026.1, 1032.5] | 0.040 | 2,199 / 1,638 / 1,733 / 1,602 / 2,541 / 1,671 / 1,783 / 1,684 / 2,142 / 1,041 / 1,620 / 1,529 |
+| CRR Mode B-F | 0.000 [0.000, 0.036] | 327 / 0 | 0 | 828.1 [811.3, 843.1] | 0.273 | 1,365 / 1,676 / 2,257 / 1,058 / 1,503 / 2,418 / 1,900 / 2,074 / 2,227 / 1,059 / 1,602 / 1,602 |
+| Mixture 1/(s(s+1)) | 0.000 [0.000, 0.036] | 398 / 0 | 0 | 817.0 [800.4, 833.4] | 0.332 | 1,684 / 1,661 / 2,118 / 1,120 / 1,431 / 1,888 / 1,804 / 2,339 / 2,295 / 1,003 / 1,581 / 1,662 |
+| Mixture 1/(s ln^2(s+1)) | 0.000 [0.000, 0.036] | 422 / 0 | 0 | 765.1 [747.1, 782.3] | 0.352 | 1,475 / 1,671 / 2,218 / 1,028 / 1,329 / 1,804 / 1,820 / 2,485 / 2,341 / 1,040 / 1,553 / 1,665 |
+| Mode B-F, no restarts | 0.000 [0.000, 0.036] | 594 / 0 | 0 | 644.8 [630.4, 659.3] | 0.495 | 1,365 / 1,676 / 2,250 / 889 / 1,011 / 1,342 / 1,482 / 3,063 / 2,470 / 875 / 1,564 / 1,643 |
+| Mixture 1/(s(s+1)), no restarts | 0.000 [0.000, 0.036] | 503 / 0 | 0 | 772.3 [757.5, 787.2] | 0.419 | 1,684 / 1,661 / 2,111 / 1,093 / 1,328 / 1,607 / 1,631 / 2,592 / 2,357 / 970 / 1,607 / 1,664 |
+| Mixture 1/(s ln^2(s+1)), no restarts | 0.000 [0.000, 0.036] | 563 / 0 | 0 | 692.6 [678.2, 706.8] | 0.469 | 1,475 / 1,671 / 2,212 / 951 / 1,139 / 1,472 / 1,546 / 2,858 / 2,422 / 908 / 1,591 / 1,644 |
+| Mode B-R, n = 2,000 | 0.000 [0.000, 0.036] | 396 / 0 | 0 | 738.0 [719.4, 756.3] | 0.330 | 1,307 / 1,679 / 2,343 / 945 / 1,210 / 1,887 / 1,907 / 2,572 / 2,341 / 1,033 / 1,557 / 1,684 |                                                                                                                                                       | Mode B-R, n = 5,000 | 0.000 [0.000, 0.036] | 408 / 0 | 0 | 735.6 [717.3, 752.8] | 0.340 | 1,035 / 1,691 / 2,434 / 905 / 1,258 / 2,331 / 1,873 / 2,332 / 2,302 / 1,062 / 1,495 / 1,682 |                                                                                                                                                                                                                                                                                                                               Per rule:
+
+| Rule | Floor τ | π pool A | π pool B | π B − τ | CRR Mode A: share of D2a runs retired after the switch | CRR Mode A: mean firings after the switch at retirement | CRR Mode B-F: share of D2a runs retired after the switch | CRR Mode B-F: mean firings after the switch at retirement |
+|---|---|---|---|---|---|---|---|---|
+| R0 | 0.8793 | 0.9167 | 0.8309 | -0.0484 | 0.000 | — | 0.930 | 1,304 |
+| R1 | 0.8332 | 0.8759 | 0.8329 | -0.0003 | 0.000 | — | 0.000 | — |
+| R2 | 0.7796 | 0.8074 | 0.7307 | -0.0490 | 0.000 | — | 0.140 | 991 |
+| R3 | 0.8615 | 0.8989 | 0.7985 | -0.0630 | 0.060 | 1,482 | 0.690 | 798 |
+| R4 | 0.8340 | 0.8744 | 0.7703 | -0.0638 | 0.070 | 2,401 | 0.840 | 1,246 |
+| R5 | 0.7788 | 0.7892 | 0.7995 | +0.0207 | 0.000 | — | 0.000 | — |
+| R6 | 0.8463 | 0.9041 | 0.8658 | +0.0195 | 0.000 | — | 0.000 | — |
+| R7 | 0.8131 | 0.8383 | 0.7477 | -0.0654 | 0.230 | 1,440 | 0.410 | 1,590 |
+| R8 | 0.7958 | 0.8453 | 0.7338 | -0.0620 | 0.050 | 1,679 | 0.080 | 948 |
+| R9 | 0.7414 | 0.8010 | 0.6984 | -0.0430 | 0.000 | — | 0.000 | — |
+| R10 | 0.7418 | 0.7894 | 0.7292 | -0.0127 | 0.000 | — | 0.000 | — |
+| R11 | 0.6917 | 0.7484 | 0.6075 | -0.0842 | 0.020 | 876 | 0.050 | 852 |
+| R12 | 0.7036 | 0.7593 | 0.7048 | +0.0011 | 0.000 | — | 0.000 | — |
+| R13 | 0.8130 | 0.8214 | 0.7741 | -0.0389 | 0.050 | 1,338 | 0.070 | 1,176 |
+| R14 | 0.6428 | 0.7290 | 0.5715 | -0.0713 | 0.000 | — | 0.060 | 660 |
+
+### D2b (20 orders)
+
+| Method | Runs with a false retirement | Justified | False | Ambiguous | Retired after the switch, by reference label of the rule (below / above / ambiguous) |
+|---|---|---|---|---|---|
+| No maintenance | 0/20 [0.000, 0.168] | 0 | 0 | 0 | 0 / 0 / 0 |
+| CRR Mode A | 0/20 [0.000, 0.168] | 81 | 0 | 0 | 81 / 0 / 0 |
+| CRR Mode B-F | 0/20 [0.000, 0.168] | 78 | 0 | 0 | 78 / 0 / 0 |
+| Mixture 1/(s(s+1)) | 0/20 [0.000, 0.168] | 97 | 0 | 1 | 98 / 0 / 0 |
+| Mixture 1/(s ln^2(s+1)) | 0/20 [0.000, 0.168] | 98 | 0 | 1 | 99 / 0 / 0 |
+| Mode B-F, no restarts | 0/20 [0.000, 0.168] | 129 | 0 | 0 | 129 / 0 / 0 |
+| Mixture 1/(s(s+1)), no restarts | 0/20 [0.000, 0.168] | 119 | 0 | 0 | 119 / 0 / 0 |
+| Mixture 1/(s ln^2(s+1)), no restarts | 0/20 [0.000, 0.168] | 125 | 0 | 0 | 125 / 0 / 0 |
+| Mode B-R, n = 2,000 | 0/20 [0.000, 0.168] | 102 | 0 | 0 | 102 / 0 / 0 |
+| Mode B-R, n = 5,000 | 0/20 [0.000, 0.168] | 97 | 0 | 0 | 97 / 0 / 0 |
+
+
+Done. Send Downloads\census_mix2_results.zip
+
+C:\Users\<user>\Downloads\crr_real_experiments\crr_real>

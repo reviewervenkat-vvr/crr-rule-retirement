@@ -1,0 +1,110 @@
+
+## coverage_CA2014_CA2018
+degraded [0, 1, 3, 4, 5, 6, 7] refB ['below', 'below', 'above', 'below', 'below', 'ambiguous', 'below', 'below']
+val_n [645.0, 4049.0, 461.0, 5677.0, 7235.0, 1675.0, 5213.0, 4470.0]
+sizes {'val': 30535, 'refA': 30535, 'poolA': 30536, 'poolB': 69277, 'refB': 69277}
+shareB*poolB n: [1362, 9845, 784, 11274, 17838, 2640, 11558, 11484]
+| Rule | Antecedent → class | Floor τ | Validation n | Share A | π pool A | Share B | π pool B | Ref. label B |
+|---|---|---|---|---|---|---|---|---|
+| R0 | IF FER == 1 THEN 1   [Pregnancy Medicaid] | 0.500 | 645 | 0.020 | 0.375 | 0.020 | 0.442 | below |
+| R1 | IF AGEP <= 18 THEN 1   [Children's Medicaid and CHIP] | 0.500 | 4049 | 0.137 | 0.352 | 0.142 | 0.377 | below |
+| R2 | IF MIL == 2 AND PINCP <= 17000 THEN 1   [VA health care, low income] | 0.542 | 461 | 0.015 | 0.592 | 0.011 | 0.679 | above |
+| R3 | IF CIT == 5 THEN 0   [Non-citizen exclusion] | 0.713 | 5677 | 0.186 | 0.750 | 0.163 | 0.647 | below |
+| R4 | IF ESR == 6 AND PINCP <= 17000 THEN 1   [Expansion adult, not working] | 0.500 | 7235 | 0.241 | 0.395 | 0.257 | 0.466 | below |
+| R5 | IF ESR == 3 AND PINCP <= 17000 THEN 1   [Expansion adult, unemployed] | 0.500 | 1675 | 0.053 | 0.346 | 0.038 | 0.459 | ambiguous |
+| R6 | IF ESR > 0 AND ESR <= 2 AND PINCP <= 17000 THEN 1   [Expansion adult, working poor] | 0.500 | 5213 | 0.169 | 0.223 | 0.167 | 0.316 | below |
+| R7 | IF ESR > 0 AND ESR <= 2 AND PINCP > 17000 THEN 0   [Employed above the limit] | 0.843 | 4470 | 0.144 | 0.868 | 0.166 | 0.779 | below |
+
+| Method | Runs with a false retirement | Retirements (justified / false) | Before the switch | EE | Recall (degraded rules) | Mean firings to retirement, degraded rules |
+|---|---|---|---|---|---|---|
+| No maintenance | 0.000 [0.000, 0.036] | 0 / 0 | 0 | 9216.8 [9210.9, 9222.7] | 0.000 | 986 / 7,119 / 8,145 / 12,871 / 1,905 / 8,335 / 8,283 |
+| CRR Mode A | 0.000 [0.000, 0.036] | 696 / 0 | 500 | 1037.5 [1012.0, 1063.4] | 0.280 | 0 / 0 / 6,741 / 0 / 0 / 0 / 5,831 |
+| CRR Mode B-F | 0.000 [0.000, 0.036] | 700 / 0 | 500 | 466.3 [452.7, 480.1] | 0.286 | 0 / 0 / 1,055 / 0 / 0 / 0 / 1,160 |
+| Betting CS | 0.000 [0.000, 0.036] | 500 / 0 | 499 | 1365.0 [1356.1, 1373.9] | 0.001 | 2 / 0 / 8,845 / 0 / 0 / 0 / 8,458 |
+| Binomial, Bonferroni | 0.080 [0.035, 0.152] | 693 / 8 | 508 | 192.8 [182.3, 202.8] | 0.276 | 0 / 0 / 485 / 0 / 0 / 0 / 426 |
+| Page–Hinkley, default | 0.180 [0.110, 0.269] | 287 / 18 | 101 | 7727.2 [7473.7, 7969.7] | 0.291 | 986 / 5,780 / 273 / 7,495 / 2,247 / 9,217 / 448 |
+| Page–Hinkley, size-matched* | 0.270 [0.186, 0.368] | 303 / 28 | 133 | 7362.8 [7088.2, 7637.5] | 0.283 | 986 / 5,302 / 224 / 5,150 / 2,266 / 8,967 / 387 |
+| ADWIN (default) | 0.000 [0.000, 0.036] | 200 / 0 | 0 | 8785.4 [8779.2, 8792.1] | 0.286 | 986 / 7,119 / 453 / 15,857 / 2,241 / 10,250 / 437 |
+
+| Method | Runs with a false retirement | Justified | False | Ambiguous | Retired after the switch, by reference label of the rule (below / above / ambiguous) |
+|---|---|---|---|---|---|
+| No maintenance | 0/20 [0.000, 0.168] | 0 | 0 | 0 | 0 / 0 / 0 |
+| CRR Mode A | 0/20 [0.000, 0.168] | 140 | 0 | 0 | 40 / 0 / 0 |
+| CRR Mode B-F | 0/20 [0.000, 0.168] | 140 | 0 | 0 | 40 / 0 / 0 |
+| Betting CS | 0/20 [0.000, 0.168] | 106 | 0 | 0 | 6 / 0 / 0 |
+| Binomial, Bonferroni | 2/20 [0.012, 0.317] | 138 | 2 | 0 | 38 / 0 / 0 |
+| Page–Hinkley, default | 0/20 [0.000, 0.168] | 69 | 0 | 0 | 63 / 0 / 0 |
+| Page–Hinkley, size-matched* | 3/20 [0.032, 0.379] | 73 | 3 | 0 | 60 / 0 / 0 |
+| ADWIN (default) | 0/20 [0.000, 0.168] | 40 | 0 | 0 | 40 / 0 / 0 |
+
+per-rule D2a: share of runs retired [pre-switch | post-switch], mean delay after switch (steps) for post retirements
+modeA   false=0  E0:1.00|0.00 E1:1.00|0.00 E2:0.00|0.00 E3:0.00|0.97(37754) E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.00|0.99(34332)
+modeB   false=0  E0:1.00|0.00 E1:1.00|0.00 E2:0.00|0.00 E3:0.00|1.00(5706) E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.00|1.00(5776)
+cs      false=0  E0:0.99|0.01(9316) E1:1.00|0.00 E2:0.00|0.00 E3:0.00|0.00 E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.00|0.00
+binomB  false=8  E0:1.00|0.00 E1:1.00|0.00 E2:0.01|0.00 E3:0.05|0.95(2068) E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.02|0.98(2061)
+ph      false=18  E0:0.00|0.00 E1:0.18|0.03(36062) E2:0.00|0.00 E3:0.18|0.82(1990) E4:0.51|0.19(43646) E5:0.02|0.00 E6:0.12|0.00 E7:0.00|1.00(2508)
+phT     false=28  E0:0.00|0.00 E1:0.23|0.06(31054) E2:0.00|0.00 E3:0.26|0.74(1773) E4:0.65|0.20(42604) E5:0.02|0.00 E6:0.15|0.00 E7:0.02|0.98(2262)
+adwin   false=0  E0:0.00|0.00 E1:0.00|0.00 E2:0.00|0.00 E3:0.00|1.00(2646) E4:0.00|0.00 E5:0.00|0.00 E6:0.00|0.00 E7:0.00|1.00(2469)
+per-rule D2b share pre|post:
+modeA   E0:1.00|0.00 E1:1.00|0.00 E2:0.00|0.00 E3:0.00|1.00 E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.00|1.00 statuses: {'justified': 140, 'false': 0, 'ambiguous': 0}
+modeB   E0:1.00|0.00 E1:1.00|0.00 E2:0.00|0.00 E3:0.00|1.00 E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.00|1.00 statuses: {'justified': 140, 'false': 0, 'ambiguous': 0}
+cs      E0:1.00|0.00 E1:1.00|0.00 E2:0.00|0.00 E3:0.00|0.05 E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.00|0.25 statuses: {'justified': 106, 'false': 0, 'ambiguous': 0}
+binomB  E0:1.00|0.00 E1:1.00|0.00 E2:0.00|0.00 E3:0.10|0.90 E4:1.00|0.00 E5:1.00|0.00 E6:1.00|0.00 E7:0.00|1.00 statuses: {'justified': 138, 'false': 2, 'ambiguous': 0}
+ph      E0:0.00|0.00 E1:0.05|0.10 E2:0.00|0.00 E3:0.00|1.00 E4:0.20|0.70 E5:0.05|0.00 E6:0.00|0.35 E7:0.00|1.00 statuses: {'justified': 69, 'false': 0, 'ambiguous': 0}
+phT     E0:0.00|0.00 E1:0.30|0.05 E2:0.00|0.00 E3:0.15|0.85 E4:0.30|0.60 E5:0.05|0.00 E6:0.00|0.50 E7:0.00|1.00 statuses: {'justified': 73, 'false': 3, 'ambiguous': 0}
+adwin   E0:0.00|0.00 E1:0.00|0.00 E2:0.00|0.00 E3:0.00|1.00 E4:0.00|0.00 E5:0.00|0.00 E6:0.00|0.00 E7:0.00|1.00 statuses: {'justified': 40, 'false': 0, 'ambiguous': 0}
+
+## coverage_CA2018_TX2018
+degraded [0, 1, 2, 4, 5, 6] refB ['below', 'below', 'below', 'above', 'below', 'below', 'below', 'above']
+val_n [540.0, 3946.0, 301.0, 4449.0, 7185.0, 1026.0, 4613.0, 4677.0]
+sizes {'val': 27710, 'refA': 27710, 'poolA': 27713, 'poolB': 49464, 'refB': 49464}
+shareB*poolB n: [1185, 7570, 809, 6240, 13184, 1531, 8269, 9013]
+| Rule | Antecedent → class | Floor τ | Validation n | Share A | π pool A | Share B | π pool B | Ref. label B |
+|---|---|---|---|---|---|---|---|---|
+| R0 | IF FER == 1 THEN 1   [Pregnancy Medicaid] | 0.500 | 540 | 0.020 | 0.456 | 0.024 | 0.230 | below |
+| R1 | IF AGEP <= 18 THEN 1   [Children's Medicaid and CHIP] | 0.500 | 3946 | 0.145 | 0.367 | 0.153 | 0.282 | below |
+| R2 | IF MIL == 2 AND PINCP <= 17000 THEN 1   [VA health care, low income] | 0.604 | 301 | 0.011 | 0.747 | 0.016 | 0.515 | below |
+| R3 | IF CIT == 5 THEN 0   [Non-citizen exclusion] | 0.614 | 4449 | 0.163 | 0.650 | 0.126 | 0.916 | above |
+| R4 | IF ESR == 6 AND PINCP <= 17000 THEN 1   [Expansion adult, not working] | 0.500 | 7185 | 0.254 | 0.462 | 0.267 | 0.273 | below |
+| R5 | IF ESR == 3 AND PINCP <= 17000 THEN 1   [Expansion adult, unemployed] | 0.500 | 1026 | 0.039 | 0.462 | 0.031 | 0.159 | below |
+| R6 | IF ESR > 0 AND ESR <= 2 AND PINCP <= 17000 THEN 1   [Expansion adult, working poor] | 0.500 | 4613 | 0.165 | 0.309 | 0.167 | 0.093 | below |
+| R7 | IF ESR > 0 AND ESR <= 2 AND PINCP > 17000 THEN 0   [Employed above the limit] | 0.743 | 4677 | 0.167 | 0.779 | 0.182 | 0.925 | above |
+
+| Method | Runs with a false retirement | Retirements (justified / false) | Before the switch | EE | Recall (degraded rules) | Mean firings to retirement, degraded rules |
+|---|---|---|---|---|---|---|
+| No maintenance | 0.000 [0.000, 0.036] | 0 / 0 | 0 | 12139.9 [12133.4, 12146.6] | 0.000 | 1,192 / 7,638 / 821 / 13,335 / 1,548 / 8,356 |
+| CRR Mode A | 0.000 [0.000, 0.036] | 561 / 0 | 384 | 312.5 [302.0, 323.4] | 0.295 | 64 / 0 / 623 / 0 / 36 / 0 |
+| CRR Mode B-F | 0.000 [0.000, 0.036] | 536 / 0 | 313 | 497.0 [486.1, 508.3] | 0.372 | 90 / 0 / 777 / 0 / 66 / 0 |
+| Betting CS | 0.000 [0.000, 0.036] | 500 / 0 | 342 | 513.5 [487.0, 539.7] | 0.263 | 250 / 0 / 833 / 0 / 211 / 0 |
+| Binomial, Bonferroni | 0.010 [0.000, 0.054] | 581 / 1 | 403 | 265.1 [247.8, 284.6] | 0.298 | 50 / 0 / 416 / 0 / 29 / 0 |
+| Page–Hinkley, default | 0.400 [0.303, 0.503] | 600 / 52 | 160 | 3151.5 [3072.0, 3222.9] | 0.820 | 204 / 293 / 228 / 61 / 129 / 127 |
+| Page–Hinkley, size-matched* | 0.480 [0.379, 0.582] | 600 / 65 | 210 | 2988.8 [2899.6, 3068.1] | 0.758 | 180 / 220 / 200 / 31 / 111 / 101 |
+| ADWIN (default) | 0.000 [0.000, 0.036] | 600 / 0 | 0 | 3511.6 [3496.0, 3527.8] | 1.000 | 174 / 789 / 179 / 205 / 109 / 165 |
+
+| Method | Runs with a false retirement | Justified | False | Ambiguous | Retired after the switch, by reference label of the rule (below / above / ambiguous) |
+|---|---|---|---|---|---|
+| No maintenance | 0/20 [0.000, 0.168] | 0 | 0 | 0 | 0 / 0 / 0 |
+| CRR Mode A | 0/20 [0.000, 0.168] | 120 | 0 | 0 | 60 / 0 / 0 |
+| CRR Mode B-F | 0/20 [0.000, 0.168] | 102 | 0 | 0 | 42 / 0 / 0 |
+| Betting CS | 0/20 [0.000, 0.168] | 99 | 0 | 1 | 39 / 0 / 0 |
+| Binomial, Bonferroni | 0/20 [0.000, 0.168] | 108 | 0 | 10 | 42 / 0 / 0 |
+| Page–Hinkley, default | 1/20 [0.001, 0.249] | 120 | 1 | 0 | 110 / 0 / 0 |
+| Page–Hinkley, size-matched* | 6/20 [0.119, 0.543] | 120 | 7 | 0 | 105 / 0 / 0 |
+| ADWIN (default) | 0/20 [0.000, 0.168] | 120 | 0 | 0 | 120 / 0 / 0 |
+
+per-rule D2a: share of runs retired [pre-switch | post-switch], mean delay after switch (steps) for post retirements
+modeA   false=0  E0:0.27|0.73(3129) E1:1.00|0.00 E2:0.00|0.61(26717) E3:0.00|0.00 E4:1.00|0.00 E5:0.57|0.43(2247) E6:1.00|0.00 E7:0.00|0.00
+modeB   false=0  E0:0.02|0.98(3678) E1:1.00|0.00 E2:0.00|0.36(41764) E3:0.00|0.00 E4:1.00|0.00 E5:0.11|0.89(1915) E6:1.00|0.00 E7:0.00|0.00
+cs      false=0  E0:0.18|0.82(11906) E1:1.00|0.00 E2:0.00|0.00 E3:0.00|0.00 E4:1.00|0.00 E5:0.24|0.76(6864) E6:1.00|0.00 E7:0.00|0.00
+binomB  false=1  E0:0.41|0.59(3583) E1:1.00|0.00 E2:0.00|0.81(17850) E3:0.01|0.00 E4:1.00|0.00 E5:0.61|0.39(2169) E6:1.00|0.00 E7:0.00|0.00
+ph      false=52  E0:0.00|1.00(8502) E1:0.24|0.76(2484) E2:0.00|1.00(13788) E3:0.26|0.00 E4:0.62|0.38(572) E5:0.01|0.99(4008) E6:0.21|0.79(855) E7:0.26|0.00
+phT     false=65  E0:0.01|0.99(7559) E1:0.34|0.66(2088) E2:0.00|1.00(12009) E3:0.31|0.00 E4:0.78|0.22(472) E5:0.03|0.97(3523) E6:0.29|0.71(748) E7:0.34|0.00
+adwin   false=0  E0:0.00|1.00(6927) E1:0.00|1.00(4725) E2:0.00|1.00(9868) E3:0.00|0.00 E4:0.00|1.00(733) E5:0.00|1.00(3500) E6:0.00|1.00(998) E7:0.00|0.00
+per-rule D2b share pre|post:
+modeA   E0:0.00|1.00 E1:1.00|0.00 E2:0.00|1.00 E3:0.00|0.00 E4:1.00|0.00 E5:0.00|1.00 E6:1.00|0.00 E7:0.00|0.00 statuses: {'justified': 120, 'false': 0, 'ambiguous': 0}
+modeB   E0:0.00|1.00 E1:1.00|0.00 E2:0.00|0.10 E3:0.00|0.00 E4:1.00|0.00 E5:0.00|1.00 E6:1.00|0.00 E7:0.00|0.00 statuses: {'justified': 102, 'false': 0, 'ambiguous': 0}
+cs      E0:0.00|1.00 E1:1.00|0.00 E2:0.00|0.00 E3:0.00|0.00 E4:1.00|0.00 E5:0.05|0.95 E6:1.00|0.00 E7:0.00|0.00 statuses: {'justified': 99, 'false': 0, 'ambiguous': 1}
+binomB  E0:0.30|0.70 E1:1.00|0.00 E2:0.00|0.90 E3:0.00|0.00 E4:1.00|0.00 E5:0.50|0.50 E6:1.00|0.00 E7:0.00|0.00 statuses: {'justified': 108, 'false': 0, 'ambiguous': 10}
+ph      E0:0.00|1.00 E1:0.10|0.90 E2:0.00|1.00 E3:0.00|0.00 E4:0.40|0.60 E5:0.00|1.00 E6:0.00|1.00 E7:0.05|0.00 statuses: {'justified': 120, 'false': 1, 'ambiguous': 0}
+phT     E0:0.00|1.00 E1:0.20|0.80 E2:0.00|1.00 E3:0.15|0.00 E4:0.55|0.45 E5:0.00|1.00 E6:0.00|1.00 E7:0.20|0.00 statuses: {'justified': 120, 'false': 7, 'ambiguous': 0}
+adwin   E0:0.00|1.00 E1:0.00|1.00 E2:0.00|1.00 E3:0.00|0.00 E4:0.00|1.00 E5:0.00|1.00 E6:0.00|1.00 E7:0.00|0.00 statuses: {'justified': 120, 'false': 0, 'ambiguous': 0}

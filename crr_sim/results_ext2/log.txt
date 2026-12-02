@@ -1,0 +1,13 @@
+ALT_m20_nu10000_geom100 58.1 s
+ALT_m20_nu0_geom100 58.5 s
+N0_m20_geom100 128.7 s
+N4_m20_geom100 160.1 s
+ALT_m20_nu10000_geom1000 54.3 s
+ALT_m20_nu0_geom1000 54.5 s
+N0_m20_geom1000 124.0 s
+N4_m20_geom1000 158.3 s
+ALT_m20_nu0_label1000 55.1 s
+ALT_m20_nu10000_label1000 55.6 s
+N0_m20_label1000 125.3 s
+N4_m20_label1000 157.9 s
+done

@@ -1,0 +1,88 @@
+{
+ "cell": "N1",
+ "m": 20,
+ "R": 2000,
+ "T": 20000,
+ "seed": 2102,
+ "tau": 0.8,
+ "alpha": 0.05,
+ "grid_k": [
+  0.05,
+  0.1,
+  0.2,
+  0.4
+ ],
+ "c": 0.5,
+ "W_bin": 100,
+ "ph": [
+  0.005,
+  50.0,
+  0.9999,
+  30
+ ],
+ "methods": {
+  "modeA": {
+   "runs_with_false": 1,
+   "rule_retirements": 1,
+   "rule_count": 40000
+  },
+  "modeB": {
+   "runs_with_false": 0,
+   "rule_retirements": 0,
+   "rule_count": 40000
+  },
+  "binom": {
+   "runs_with_false": 172,
+   "rule_retirements": 179,
+   "rule_count": 40000
+  },
+  "binomB": {
+   "runs_with_false": 3,
+   "rule_retirements": 3,
+   "rule_count": 40000
+  },
+  "ph": {
+   "runs_with_false": 15,
+   "rule_retirements": 15,
+   "rule_count": 40000
+  },
+  "phT": {
+   "runs_with_false": 31,
+   "rule_retirements": 31,
+   "rule_count": 40000
+  },
+  "binomT": {
+   "runs_with_false": 0,
+   "rule_retirements": 0,
+   "rule_count": 40000
+  },
+  "cs": {
+   "runs_with_false": 1,
+   "rule_retirements": 1,
+   "rule_count": 40000
+  }
+ },
+ "mean_fires_per_rule": [
+  4768.771,
+  2137.5975,
+  1507.3335,
+  1572.7195,
+  2054.9305,
+  1956.6155,
+  816.484,
+  2142.633,
+  0.0,
+  399.792,
+  212.742,
+  2.1665,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  175.8715,
+  0.0,
+  4.131,
+  0.0
+ ],
+ "seconds": 323.2
+}

@@ -1,0 +1,43 @@
+{
+ "cell": "N0",
+ "m": 5,
+ "R": 2000,
+ "T": 20000,
+ "seed": 4201,
+ "tau": 0.8,
+ "alpha": 0.05,
+ "grid_k": [
+  0.05,
+  0.1,
+  0.2,
+  0.4
+ ],
+ "c": 0.5,
+ "W_bin": 100,
+ "ph": [
+  0.005,
+  50.0,
+  0.9999,
+  30
+ ],
+ "methods": {
+  "adwin": {
+   "runs_with_false": 0,
+   "rule_retirements": 0,
+   "rule_count": 10000
+  },
+  "hddm": {
+   "runs_with_false": 751,
+   "rule_retirements": 914,
+   "rule_count": 10000
+  }
+ },
+ "mean_fires_per_rule": [
+  1639.3485,
+  3579.428,
+  2303.766,
+  891.9055,
+  5397.928
+ ],
+ "seconds": 25.6
+}

@@ -1,0 +1,39 @@
+Table S21.1 null cells, runs with a false retirement (2,000 runs)
+N0 0 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N0 100 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N0 1000 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N4 0 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+N4 100 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+N4 1000 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+
+Table S21.2 single-rule scenario
+0 0 Mode A retired 500 false 0 mean firings 268.5 shift vs d=0 [0] lost 0
+0 0 Mode B-F retired 500 false 0 mean firings 473.6 shift vs d=0 [0] lost 0
+0 100 Mode A retired 500 false 0 mean firings 292.7 shift vs d=0 [100] lost 0
+0 100 Mode B-F retired 500 false 0 mean firings 497.4 shift vs d=0 [100] lost 0
+0 1000 Mode A retired 500 false 0 mean firings 507.4 shift vs d=0 [1000] lost 0
+0 1000 Mode B-F retired 500 false 0 mean firings 711.7 shift vs d=0 [1000] lost 0
+10000 0 Mode A retired 198 false 0 mean firings 2162.9 shift vs d=0 [0] lost 0
+10000 0 Mode B-F retired 500 false 0 mean firings 464.2 shift vs d=0 [0] lost 0
+10000 100 Mode A retired 187 false 0 mean firings 2175.5 shift vs d=0 [100] lost 11
+10000 100 Mode B-F retired 500 false 0 mean firings 488.0 shift vs d=0 [100] lost 0
+10000 1000 Mode A retired 78 false 0 mean firings 2220.6 shift vs d=0 [1000] lost 120
+10000 1000 Mode B-F retired 500 false 0 mean firings 701.9 shift vs d=0 [1000] lost 0
+
+Table S21.3 SPLIT cell (precision about 0.82 in every region; any retirement is false)
+all {'Mode A': ('0.0005 [0.0000, 0.0028]', 1), 'Mode B-F': ('0.0005 [0.0000, 0.0028]', 1)}
+audit0.1 {'Mode A': ('0.0000 [0.0000, 0.0018]', 0), 'Mode B-F': ('0.0000 [0.0000, 0.0018]', 0)}
+audit0.5 {'Mode A': ('0.0010 [0.0001, 0.0036]', 2), 'Mode B-F': ('0.0000 [0.0000, 0.0018]', 0)}
+biased {'Mode A': ('1.0000 [0.9982, 1.0000]', 8274), 'Mode B-F': ('1.0000 [0.9982, 1.0000]', 4554)}
+
+Table S21.4 audit rate; declining rule 0 at 0.70 from the start (500 runs, 40,000 steps)
+1 Mode A retired 500 false runs 0 median firings 243.0 median steps 1031.5
+1 Mode B-F retired 500 false runs 0 median firings 484.5 median steps 2032.0
+0.5 Mode A retired 500 false runs 0 median firings 490.0 median steps 2009.0
+0.5 Mode B-F retired 500 false runs 0 median firings 1002.5 median steps 4176.0
+0.25 Mode A retired 500 false runs 0 median firings 969.5 median steps 4071.0
+0.25 Mode B-F retired 500 false runs 0 median firings 2013.5 median steps 8435.5
+0.1 Mode A retired 500 false runs 0 median firings 2506.0 median steps 10473.5
+0.1 Mode B-F retired 489 false runs 0 median firings 4789.0 median steps 20122.0
+0.05 Mode A retired 456 false runs 0 median firings 4436.5 median steps 18578.0
+0.05 Mode B-F retired 229 false runs 0 median firings 7150.0 median steps 30044.0

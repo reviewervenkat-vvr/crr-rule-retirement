@@ -1,0 +1,642 @@
+{
+ "ADVa_d0": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.001,
+   "fwer_comp": 0.001,
+   "comp_ci": [
+    2.531748749129404e-05,
+    0.005558924279826672
+   ],
+   "just_per_run": 0.999,
+   "restart_events_per_run": 1.0
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.005,
+   "comp_ci": [
+    0.00162541951756276,
+    0.011629470559812147
+   ],
+   "just_per_run": 1.001,
+   "restart_events_per_run": 1.005
+  },
+  "phT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 1.0,
+   "comp_ci": [
+    0.9963179161031344,
+    1.0
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 2.0
+  }
+ },
+ "ADVa_d1000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.005,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.002,
+   "fwer_comp": 0.002,
+   "comp_ci": [
+    0.00024230111687723185,
+    0.007205838911457497
+   ],
+   "just_per_run": 0.997,
+   "restart_events_per_run": 0.997
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.004,
+   "comp_ci": [
+    0.0010909079877259714,
+    0.010209664683929871
+   ],
+   "just_per_run": 1.01,
+   "restart_events_per_run": 1.004
+  },
+  "phT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.253,
+   "comp_ci": [
+    0.22631524866453998,
+    0.2811472625832939
+   ],
+   "just_per_run": 1.747,
+   "restart_events_per_run": 1.253
+  }
+ },
+ "ADVa_d2000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.028,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.001,
+   "fwer_comp": 0.001,
+   "comp_ci": [
+    2.531748749129404e-05,
+    0.005558924279826672
+   ],
+   "just_per_run": 0.98,
+   "restart_events_per_run": 0.98
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.021,
+   "restart_events_per_run": 1.0
+  },
+  "phT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.004,
+   "comp_ci": [
+    0.0010909079877259714,
+    0.010209664683929871
+   ],
+   "just_per_run": 1.996,
+   "restart_events_per_run": 1.004
+  }
+ },
+ "ADVa_d4000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.002,
+   "fwer_comp": 0.002,
+   "comp_ci": [
+    0.00024230111687723185,
+    0.007205838911457497
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.002
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.154,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 0.498,
+   "restart_events_per_run": 0.498
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.003,
+   "comp_ci": [
+    0.0006190999316495713,
+    0.008742023238478303
+   ],
+   "just_per_run": 1.041,
+   "restart_events_per_run": 1.003
+  },
+  "phT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 2.0,
+   "restart_events_per_run": 1.0
+  }
+ },
+ "ADVb_d0": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.0
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.007,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.001,
+   "fwer_comp": 0.001,
+   "comp_ci": [
+    2.531748749129404e-05,
+    0.005558924279826672
+   ],
+   "just_per_run": 0.944,
+   "restart_events_per_run": 0.945
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.003,
+   "comp_ci": [
+    0.0006190999316495713,
+    0.008742023238478303
+   ],
+   "just_per_run": 1.02,
+   "restart_events_per_run": 1.003
+  },
+  "phT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.961,
+   "comp_ci": [
+    0.947069064214555,
+    0.9721228512046636
+   ],
+   "just_per_run": 1.0,
+   "restart_events_per_run": 1.961
+  }
+ },
+ "ADVb_d1000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.088,
+   "restart_events_per_run": 1.0
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.005,
+   "comp_ci": [
+    0.00162541951756276,
+    0.011629470559812147
+   ],
+   "just_per_run": 1.088,
+   "restart_events_per_run": 1.005
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.233,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.002,
+   "fwer_comp": 0.002,
+   "comp_ci": [
+    0.00024230111687723185,
+    0.007205838911457497
+   ],
+   "just_per_run": 0.613,
+   "restart_events_per_run": 0.613
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.009,
+   "comp_ci": [
+    0.004123395660342472,
+    0.017015783069894586
+   ],
+   "just_per_run": 1.142,
+   "restart_events_per_run": 1.009
+  },
+  "phT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.082,
+   "comp_ci": [
+    0.06574586027183191,
+    0.10076286741531137
+   ],
+   "just_per_run": 1.903,
+   "restart_events_per_run": 1.082
+  }
+ },
+ "ADVb_d2000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.701,
+   "restart_events_per_run": 1.0
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.017,
+   "comp_ci": [
+    0.009933512592716534,
+    0.027079496864851366
+   ],
+   "just_per_run": 1.701,
+   "restart_events_per_run": 1.017
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.715,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.001,
+   "fwer_comp": 0.001,
+   "comp_ci": [
+    2.531748749129404e-05,
+    0.005558924279826672
+   ],
+   "just_per_run": 0.105,
+   "restart_events_per_run": 0.105
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.005,
+   "comp_ci": [
+    0.00162541951756276,
+    0.011629470559812147
+   ],
+   "just_per_run": 1.243,
+   "restart_events_per_run": 1.005
+  },
+  "phT": {
+   "fwer_own": 0.001,
+   "fwer_comp": 0.001,
+   "comp_ci": [
+    2.531748749129404e-05,
+    0.005558924279826672
+   ],
+   "just_per_run": 2.0,
+   "restart_events_per_run": 1.0
+  }
+ },
+ "ADVb_d4000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "modeA": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.999,
+   "restart_events_per_run": 1.0
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.999,
+   "restart_events_per_run": 1.0
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 1.992,
+   "restart_events_per_run": 1.0
+  },
+  "cs": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 0.008,
+   "restart_events_per_run": 0.008
+  },
+  "binomT": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.004,
+   "comp_ci": [
+    0.0010909079877259714,
+    0.010209664683929871
+   ],
+   "just_per_run": 1.458,
+   "restart_events_per_run": 1.004
+  },
+  "phT": {
+   "fwer_own": 0.001,
+   "fwer_comp": 0.001,
+   "comp_ci": [
+    2.531748749129404e-05,
+    0.005558924279826672
+   ],
+   "just_per_run": 2.0,
+   "restart_events_per_run": 1.0
+  }
+ },
+ "HET0": {
+  "runs": 2000,
+  "init_below_mean": 2.55,
+  "modeA": {
+   "fwer_own": 0.0005,
+   "fwer_comp": 0.0005,
+   "comp_ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "just_per_run": 1.061,
+   "restart_events_per_run": 0.904
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0005,
+   "fwer_comp": 0.0005,
+   "comp_ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "just_per_run": 1.1,
+   "restart_events_per_run": 0.936
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.0018427397934059364
+   ],
+   "just_per_run": 0.6095,
+   "restart_events_per_run": 0.5265
+  },
+  "cs": {
+   "fwer_own": 0.0015,
+   "fwer_comp": 0.0015,
+   "comp_ci": [
+    0.00030944294931233306,
+    0.004377320104529616
+   ],
+   "just_per_run": 0.7245,
+   "restart_events_per_run": 0.642
+  },
+  "binomT": {
+   "fwer_own": 0.002,
+   "fwer_comp": 0.002,
+   "comp_ci": [
+    0.0005451931252109994,
+    0.005112808605346209
+   ],
+   "just_per_run": 0.5745,
+   "restart_events_per_run": 0.497
+  },
+  "phT": {
+   "fwer_own": 0.01,
+   "fwer_comp": 0.01,
+   "comp_ci": [
+    0.006118657542743463,
+    0.015402125783560048
+   ],
+   "just_per_run": 0.002,
+   "restart_events_per_run": 0.012
+  }
+ },
+ "HET1": {
+  "runs": 2000,
+  "init_below_mean": 2.55,
+  "modeA": {
+   "fwer_own": 0.0005,
+   "fwer_comp": 0.0005,
+   "comp_ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "just_per_run": 4.908,
+   "restart_events_per_run": 4.264
+  },
+  "modeA_noR": {
+   "fwer_own": 0.0005,
+   "fwer_comp": 0.0025,
+   "comp_ci": [
+    0.0008122259751939095,
+    0.005824445334518517
+   ],
+   "just_per_run": 4.8905,
+   "restart_events_per_run": 4.196
+  },
+  "modeB": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.0018427397934059364
+   ],
+   "just_per_run": 4.7075,
+   "restart_events_per_run": 4.2745
+  },
+  "cs": {
+   "fwer_own": 0.0005,
+   "fwer_comp": 0.0005,
+   "comp_ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "just_per_run": 1.796,
+   "restart_events_per_run": 1.5515
+  },
+  "binomT": {
+   "fwer_own": 0.0015,
+   "fwer_comp": 0.002,
+   "comp_ci": [
+    0.0005451931252109994,
+    0.005112808605346209
+   ],
+   "just_per_run": 4.3605,
+   "restart_events_per_run": 3.8605
+  },
+  "phT": {
+   "fwer_own": 0.1645,
+   "fwer_comp": 0.1645,
+   "comp_ci": [
+    0.14850326710395695,
+    0.18148671415786674
+   ],
+   "just_per_run": 2.8395,
+   "restart_events_per_run": 2.906
+  }
+ }
+}

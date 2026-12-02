@@ -1,0 +1,24 @@
+{
+ "N": 200000,
+ "m": 20,
+ "grid": 4,
+ "python": "3.13.18",
+ "machine": "x86_64",
+ "cpu_count": 2,
+ "route": {
+  "us_per_label_median": 1.2760201150001649,
+  "peak_kib_max": 0.40625
+ },
+ "A": {
+  "us_per_label_median": 7.415536665000104,
+  "peak_kib_max": 1.671875
+ },
+ "B": {
+  "us_per_label_median": 10.909339770000201,
+  "peak_kib_max": 1.671875
+ },
+ "A+diag": {
+  "us_per_label_median": 61.521697080000315,
+  "peak_kib_max": 5621.390625
+ }
+}

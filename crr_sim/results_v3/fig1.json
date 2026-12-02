@@ -1,0 +1,11 @@
+{
+ "T": 12000,
+ "nu": 4000,
+ "seed": 7,
+ "ph_alarm": 5669,
+ "global_modeA_alarm": null,
+ "crr_alarm": 7572,
+ "crr_fires_after": 546,
+ "overall_acc_before": 0.9000000000000001,
+ "overall_acc_after": 0.8625000000000002
+}

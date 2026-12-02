@@ -1,0 +1,98 @@
+{
+ "N3d": {
+  "modeA": {
+   "n_ret": 5,
+   "n_true": 0,
+   "n_false": 5,
+   "runs_false": 5,
+   "runs_false_ci": [
+    0.005,
+    0.038
+   ],
+   "runs_false_pre": 4,
+   "true_with_input": 0,
+   "true_no_input": 0,
+   "false_with_input": 0,
+   "recall": null
+  },
+  "input": {
+   "n_ret": 402,
+   "n_true": 0,
+   "n_false": 402,
+   "runs_false": 275,
+   "runs_false_ci": [
+    0.879,
+    0.945
+   ],
+   "runs_false_pre": 6,
+   "true_with_input": 0,
+   "true_no_input": 0,
+   "false_with_input": 402,
+   "recall": null
+  }
+ },
+ "CONC": {
+  "modeA": {
+   "n_ret": 672,
+   "n_true": 672,
+   "n_false": 0,
+   "runs_false": 0,
+   "runs_false_ci": [
+    0,
+    0.012
+   ],
+   "runs_false_pre": 0,
+   "true_with_input": 1,
+   "true_no_input": 671,
+   "false_with_input": 0,
+   "recall": 0.747
+  },
+  "input": {
+   "n_ret": 6,
+   "n_true": 0,
+   "n_false": 6,
+   "runs_false": 6,
+   "runs_false_ci": [
+    0.007,
+    0.043
+   ],
+   "runs_false_pre": 6,
+   "true_with_input": 0,
+   "true_no_input": 0,
+   "false_with_input": 6,
+   "recall": 0.0
+  }
+ },
+ "BOTH": {
+  "modeA": {
+   "n_ret": 162,
+   "n_true": 162,
+   "n_false": 0,
+   "runs_false": 0,
+   "runs_false_ci": [
+    0,
+    0.012
+   ],
+   "runs_false_pre": 0,
+   "true_with_input": 126,
+   "true_no_input": 36,
+   "false_with_input": 0,
+   "recall": 0.18
+  },
+  "input": {
+   "n_ret": 387,
+   "n_true": 283,
+   "n_false": 104,
+   "runs_false": 94,
+   "runs_false_ci": [
+    0.261,
+    0.369
+   ],
+   "runs_false_pre": 6,
+   "true_with_input": 283,
+   "true_no_input": 0,
+   "false_with_input": 104,
+   "recall": 0.314
+  }
+ }
+}

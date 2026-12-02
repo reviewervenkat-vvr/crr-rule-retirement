@@ -1,0 +1,61 @@
+{
+ "cell": "N2",
+ "m": 5,
+ "R": 2000,
+ "T": 20000,
+ "seed": 2203,
+ "tau": 0.8,
+ "alpha": 0.05,
+ "grid_k": [
+  0.05,
+  0.1,
+  0.2,
+  0.4
+ ],
+ "c": 0.5,
+ "W_bin": 100,
+ "ph": [
+  0.005,
+  50.0,
+  0.9999,
+  30
+ ],
+ "methods": {
+  "modeA": {
+   "runs_with_false": 6,
+   "rule_retirements": 6,
+   "rule_count": 10000,
+   "def_share": 0.310054275,
+   "feedback": null
+  },
+  "modeB": {
+   "runs_with_false": 1,
+   "rule_retirements": 1,
+   "rule_count": 10000,
+   "def_share": 0.309677225,
+   "feedback": null
+  },
+  "modeM": {
+   "runs_with_false": 5,
+   "rule_retirements": 5,
+   "rule_count": 10000,
+   "def_share": 0.3099687,
+   "feedback": null
+  },
+  "modeMs": {
+   "runs_with_false": 4,
+   "rule_retirements": 4,
+   "rule_count": 10000,
+   "def_share": 0.3099484,
+   "feedback": null
+  }
+ },
+ "mean_fires_per_rule": [
+  1637.086,
+  3581.6545,
+  2306.613,
+  888.537,
+  5385.024
+ ],
+ "seconds": 62.9
+}

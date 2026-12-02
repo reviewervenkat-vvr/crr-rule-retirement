@@ -1,0 +1,40 @@
+{
+ "cell": "N4",
+ "m": 5,
+ "R": 2000,
+ "T": 20000,
+ "seed": 2205,
+ "tau": 0.8,
+ "alpha": 0.05,
+ "grid_k": [
+  0.05,
+  0.1,
+  0.2,
+  0.4
+ ],
+ "c": 0.5,
+ "W_bin": 100,
+ "ph": [
+  0.005,
+  50.0,
+  0.9999,
+  30
+ ],
+ "methods": {
+  "modeA": {
+   "runs_with_false": 39,
+   "rule_retirements": 39,
+   "rule_count": 10000,
+   "def_share": 0.0878381,
+   "feedback": "modeA"
+  }
+ },
+ "mean_fires_per_rule": [
+  610.745,
+  15115.4285,
+  562.083,
+  533.2605,
+  1421.721
+ ],
+ "seconds": 52.4
+}

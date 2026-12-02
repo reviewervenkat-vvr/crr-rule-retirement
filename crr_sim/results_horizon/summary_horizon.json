@@ -1,0 +1,612 @@
+{
+ "F_500": {
+  "N0": {
+   "k": 14,
+   "R": 2000,
+   "ci": [
+    0.0038320939003739125,
+    0.01171694577053208
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 15996,
+   "epmax": 2
+  },
+  "N2": {
+   "k": 1,
+   "R": 2000,
+   "ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 16188,
+   "epmax": 2
+  },
+  "N4": {
+   "k": 3,
+   "R": 2000,
+   "ci": [
+    0.00030944294931233306,
+    0.004377320104529616
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 8811,
+   "epmax": 2
+  },
+  "ALT0": {
+   "detect": 435,
+   "R": 500,
+   "ci": [
+    0.8373235180629985,
+    0.8982170671600536
+   ],
+   "median": 289.0,
+   "mean": 295.1632183908046,
+   "false_any": 0,
+   "exp_drop_runs": 65,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 65,
+   "unmon_fires_mean": 554.374,
+   "undetected_unmon": 65
+  },
+  "ALT10000": {
+   "detect": 0,
+   "R": 500,
+   "ci": [
+    0.0,
+    0.007350610051907784
+   ],
+   "median": null,
+   "mean": null,
+   "false_any": 0,
+   "exp_drop_runs": 500,
+   "exp_before_change": 500,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 2384.632,
+   "undetected_unmon": 500
+  }
+ },
+ "F_1000": {
+  "N0": {
+   "k": 13,
+   "R": 2000,
+   "ci": [
+    0.003465381208667553,
+    0.011089549271656375
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 13991,
+   "epmax": 2
+  },
+  "N2": {
+   "k": 1,
+   "R": 2000,
+   "ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 14227,
+   "epmax": 2
+  },
+  "N4": {
+   "k": 2,
+   "R": 2000,
+   "ci": [
+    0.00012112759055682972,
+    0.0036076285698285315
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 7999,
+   "epmax": 2
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 338.5,
+   "mean": 361.25,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 0,
+   "R": 500,
+   "ci": [
+    0.0,
+    0.007350610051907784
+   ],
+   "median": null,
+   "mean": null,
+   "false_any": 0,
+   "exp_drop_runs": 500,
+   "exp_before_change": 500,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 2384.632,
+   "undetected_unmon": 500
+  }
+ },
+ "F_2000": {
+  "N0": {
+   "k": 9,
+   "R": 2000,
+   "ci": [
+    0.0020596885284903574,
+    0.00852514124099515
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 8055,
+   "epmax": 2
+  },
+  "N2": {
+   "k": 2,
+   "R": 2000,
+   "ci": [
+    0.00012112759055682972,
+    0.0036076285698285315
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 6706,
+   "epmax": 2
+  },
+  "N4": {
+   "k": 10,
+   "R": 2000,
+   "ci": [
+    0.0024002197556657725,
+    0.009175895070019778
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 5453,
+   "epmax": 2
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 365.5,
+   "mean": 383.71,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 0,
+   "R": 500,
+   "ci": [
+    0.0,
+    0.007350610051907784
+   ],
+   "median": null,
+   "mean": null,
+   "false_any": 0,
+   "exp_drop_runs": 500,
+   "exp_before_change": 500,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 2384.632,
+   "undetected_unmon": 500
+  }
+ },
+ "F_5000": {
+  "N0": {
+   "k": 6,
+   "R": 2000,
+   "ci": [
+    0.0011017182250253471,
+    0.00651821860997453
+   ],
+   "exp_runs": 0,
+   "unmon_end": 0,
+   "epmax": 2
+  },
+  "N2": {
+   "k": 0,
+   "R": 2000,
+   "ci": [
+    0.0,
+    0.0018427397934059364
+   ],
+   "exp_runs": 624,
+   "unmon_end": 624,
+   "epmax": 1
+  },
+  "N4": {
+   "k": 5,
+   "R": 2000,
+   "ci": [
+    0.0008122259751939095,
+    0.005824445334518517
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 2011,
+   "epmax": 2
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 406.5,
+   "mean": 421.568,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 391.0,
+   "mean": 403.496,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  }
+ },
+ "F_0": {
+  "N0": {
+   "k": 0,
+   "R": 2000,
+   "ci": [
+    0.0,
+    0.0018427397934059364
+   ],
+   "exp_runs": 0,
+   "unmon_end": 0,
+   "epmax": 1
+  },
+  "N2": {
+   "k": 0,
+   "R": 2000,
+   "ci": [
+    0.0,
+    0.0018427397934059364
+   ],
+   "exp_runs": 0,
+   "unmon_end": 0,
+   "epmax": 1
+  },
+  "N4": {
+   "k": 1,
+   "R": 2000,
+   "ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "exp_runs": 0,
+   "unmon_end": 0,
+   "epmax": 2
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 456.5,
+   "mean": 474.214,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 445.0,
+   "mean": 453.342,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  }
+ },
+ "R_500": {
+  "N0": {
+   "k": 15,
+   "R": 2000,
+   "ci": [
+    0.004203591756889188,
+    0.01233998373578594
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 10
+  },
+  "N2": {
+   "k": 1,
+   "R": 2000,
+   "ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 14
+  },
+  "N4": {
+   "k": 5,
+   "R": 2000,
+   "ci": [
+    0.0008122259751939095,
+    0.005824445334518517
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 24
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 314.0,
+   "mean": 384.578,
+   "false_any": 0,
+   "exp_drop_runs": 65,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 65,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 482,
+   "R": 500,
+   "ci": [
+    0.9436998237982089,
+    0.9785271434139067
+   ],
+   "median": 560.0,
+   "mean": 742.3734439834025,
+   "false_any": 0,
+   "exp_drop_runs": 500,
+   "exp_before_change": 500,
+   "exp_after_change_no_detect_before": 490,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  }
+ },
+ "R_1000": {
+  "N0": {
+   "k": 17,
+   "R": 2000,
+   "ci": [
+    0.0049591350217812556,
+    0.013574546199731806
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 5
+  },
+  "N2": {
+   "k": 1,
+   "R": 2000,
+   "ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 7
+  },
+  "N4": {
+   "k": 5,
+   "R": 2000,
+   "ci": [
+    0.0008122259751939095,
+    0.005824445334518517
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 14
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 338.5,
+   "mean": 361.25,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 499,
+   "R": 500,
+   "ci": [
+    0.9889075231010312,
+    0.9999493656659926
+   ],
+   "median": 415.0,
+   "mean": 469.1643286573146,
+   "false_any": 0,
+   "exp_drop_runs": 500,
+   "exp_before_change": 500,
+   "exp_after_change_no_detect_before": 66,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  }
+ },
+ "R_2000": {
+  "N0": {
+   "k": 10,
+   "R": 2000,
+   "ci": [
+    0.0024002197556657725,
+    0.009175895070019778
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 3
+  },
+  "N2": {
+   "k": 2,
+   "R": 2000,
+   "ci": [
+    0.00012112759055682972,
+    0.0036076285698285315
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 4
+  },
+  "N4": {
+   "k": 10,
+   "R": 2000,
+   "ci": [
+    0.0024002197556657725,
+    0.009175895070019778
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 7
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 365.5,
+   "mean": 383.71,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 412.0,
+   "mean": 421.968,
+   "false_any": 0,
+   "exp_drop_runs": 500,
+   "exp_before_change": 500,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  }
+ },
+ "R_5000": {
+  "N0": {
+   "k": 6,
+   "R": 2000,
+   "ci": [
+    0.0011017182250253471,
+    0.00651821860997453
+   ],
+   "exp_runs": 0,
+   "unmon_end": 0,
+   "epmax": 2
+  },
+  "N2": {
+   "k": 0,
+   "R": 2000,
+   "ci": [
+    0.0,
+    0.0018427397934059364
+   ],
+   "exp_runs": 624,
+   "unmon_end": 0,
+   "epmax": 2
+  },
+  "N4": {
+   "k": 5,
+   "R": 2000,
+   "ci": [
+    0.0008122259751939095,
+    0.005824445334518517
+   ],
+   "exp_runs": 2000,
+   "unmon_end": 0,
+   "epmax": 4
+  },
+  "ALT0": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 406.5,
+   "mean": 421.568,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  },
+  "ALT10000": {
+   "detect": 500,
+   "R": 500,
+   "ci": [
+    0.9926493899480923,
+    1.0
+   ],
+   "median": 391.0,
+   "mean": 403.496,
+   "false_any": 0,
+   "exp_drop_runs": 0,
+   "exp_before_change": 0,
+   "exp_after_change_no_detect_before": 0,
+   "unmon_fires_mean": 0.0,
+   "undetected_unmon": 0
+  }
+ },
+ "bounds": {
+  "500": 530.596014831096,
+  "1000": 556.0893863031943,
+  "2000": 581.5827577752926,
+  "5000": 615.2831617576592,
+  "20000": 666.2699047018557
+ }
+}

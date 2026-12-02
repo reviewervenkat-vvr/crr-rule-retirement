@@ -1,0 +1,33 @@
+ALT_m20_nu10000 45.5 s
+ALT_m20_nu0 46.0 s
+N0_m5 76.5 s
+N0_m20 184.1 s
+N2_m5 62.9 s
+N2_m20 188.3 s
+N4_m5 75.5 s
+N4_m20 202.3 s
+SIM_DONE
+RQ4_nu10000_a0.05_k0.4_modeA-modeB-modeM-modeMs 56.6 s
+RQ4_nu0_a0.05_k0.4_modeA-modeB-modeM-modeMs 59.1 s
+HET1 0 {'modeA': (0, 0, 365), 'modeB': (0, 0, 465), 'modeM': (0, 0, 493), 'modeMs': (0, 0, 496)}
+HET1 1 {'modeA': (0, 0, 582), 'modeB': (0, 0, 462), 'modeM': (0, 0, 605), 'modeMs': (0, 0, 602)}
+HET1 2 {'modeA': (0, 0, 906), 'modeB': (0, 0, 812), 'modeM': (0, 0, 972), 'modeMs': (0, 0, 978)}
+HET1 3 {'modeA': (0, 0, 602), 'modeB': (0, 0, 470), 'modeM': (0, 0, 605), 'modeMs': (0, 0, 607)}
+HET1 4 {'modeA': (0, 0, 708), 'modeB': (0, 0, 648), 'modeM': (0, 0, 706), 'modeMs': (0, 0, 705)}
+HET1 5 {'modeA': (0, 0, 10), 'modeB': (0, 0, 1), 'modeM': (0, 0, 10), 'modeMs': (0, 0, 10)}
+HET1 6 {'modeA': (0, 0, 351), 'modeB': (0, 0, 328), 'modeM': (0, 0, 400), 'modeMs': (0, 0, 400)}
+HET1 7 {'modeA': (0, 0, 653), 'modeB': (0, 0, 579), 'modeM': (0, 0, 697), 'modeMs': (0, 0, 699)}
+HET1 8 {'modeA': (0, 0, 582), 'modeB': (0, 0, 475), 'modeM': (0, 0, 667), 'modeMs': (0, 0, 676)}
+HET1 9 {'modeA': (0, 0, 577), 'modeB': (0, 0, 428), 'modeM': (0, 0, 626), 'modeMs': (0, 0, 632)}
+HET1 10 {'modeA': (0, 0, 281), 'modeB': (0, 0, 484), 'modeM': (0, 0, 568), 'modeMs': (0, 0, 600)}
+HET1 11 {'modeA': (0, 0, 379), 'modeB': (0, 0, 385), 'modeM': (0, 0, 489), 'modeMs': (0, 0, 534)}
+HET1 12 {'modeA': (0, 0, 367), 'modeB': (0, 0, 406), 'modeM': (0, 0, 451), 'modeMs': (0, 0, 476)}
+HET1 13 {'modeA': (0, 0, 705), 'modeB': (0, 0, 698), 'modeM': (0, 0, 707), 'modeMs': (0, 0, 709)}
+HET1 14 {'modeA': (0, 0, 536), 'modeB': (0, 0, 531), 'modeM': (0, 0, 652), 'modeMs': (0, 0, 651)}
+HET1 15 {'modeA': (1, 1, 662), 'modeB': (0, 0, 695), 'modeM': (1, 1, 699), 'modeMs': (1, 1, 700)}
+HET1 16 {'modeA': (0, 0, 297), 'modeB': (0, 0, 276), 'modeM': (0, 0, 298), 'modeMs': (0, 0, 300)}
+HET1 17 {'modeA': (0, 0, 597), 'modeB': (0, 0, 592), 'modeM': (0, 0, 603), 'modeMs': (0, 0, 603)}
+HET1 18 {'modeA': (0, 0, 448), 'modeB': (0, 0, 486), 'modeM': (0, 0, 540), 'modeMs': (0, 0, 565)}
+HET1 19 {'modeA': (0, 0, 208), 'modeB': (0, 0, 194), 'modeM': (0, 0, 209), 'modeMs': (0, 0, 209)}
+HET_HET1 254.0 s
+ALL_DONE

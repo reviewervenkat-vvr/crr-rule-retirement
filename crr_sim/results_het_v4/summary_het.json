@@ -1,0 +1,242 @@
+{
+ "ADVa_d0": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.926,
+   "comp_ci": [
+    0.9079882639857509,
+    0.9414505557393473
+   ],
+   "just_per_run": 1.003,
+   "restart_events_per_run": 1.926
+  },
+  "hddm": {
+   "fwer_own": 0.021,
+   "fwer_comp": 0.966,
+   "comp_ci": [
+    0.9528105613842925,
+    0.9763413518924032
+   ],
+   "just_per_run": 1.012,
+   "restart_events_per_run": 1.958
+  }
+ },
+ "ADVa_d1000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.151,
+   "comp_ci": [
+    0.12936136200265355,
+    0.17471546603819102
+   ],
+   "just_per_run": 1.811,
+   "restart_events_per_run": 1.151
+  },
+  "hddm": {
+   "fwer_own": 0.031,
+   "fwer_comp": 0.147,
+   "comp_ci": [
+    0.12561721113351154,
+    0.17048407987908906
+   ],
+   "just_per_run": 1.842,
+   "restart_events_per_run": 1.126
+  }
+ },
+ "ADVa_d2000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.008,
+   "comp_ci": [
+    0.003459976165329311,
+    0.015702049176074682
+   ],
+   "just_per_run": 1.984,
+   "restart_events_per_run": 1.008
+  },
+  "hddm": {
+   "fwer_own": 0.034,
+   "fwer_comp": 0.042,
+   "comp_ci": [
+    0.030434706263140023,
+    0.05635029157574473
+   ],
+   "just_per_run": 1.956,
+   "restart_events_per_run": 1.019
+  }
+ },
+ "ADVa_d4000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 2.0,
+   "restart_events_per_run": 1.0
+  },
+  "hddm": {
+   "fwer_own": 0.023,
+   "fwer_comp": 0.023,
+   "comp_ci": [
+    0.014634582325176759,
+    0.03431233761285437
+   ],
+   "just_per_run": 1.981,
+   "restart_events_per_run": 1.002
+  }
+ },
+ "ADVb_d0": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.366,
+   "comp_ci": [
+    0.33607574878480256,
+    0.3967158587963668
+   ],
+   "just_per_run": 1.016,
+   "restart_events_per_run": 1.366
+  },
+  "hddm": {
+   "fwer_own": 0.031,
+   "fwer_comp": 0.618,
+   "comp_ci": [
+    0.5870738501726676,
+    0.6482291898918402
+   ],
+   "just_per_run": 1.082,
+   "restart_events_per_run": 1.6
+  }
+ },
+ "ADVb_d1000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.015,
+   "comp_ci": [
+    0.008419049750034378,
+    0.024619700097041154
+   ],
+   "just_per_run": 1.946,
+   "restart_events_per_run": 1.015
+  },
+  "hddm": {
+   "fwer_own": 0.032,
+   "fwer_comp": 0.044,
+   "comp_ci": [
+    0.032149497010871435,
+    0.05862041920633091
+   ],
+   "just_per_run": 1.954,
+   "restart_events_per_run": 1.016
+  }
+ },
+ "ADVb_d2000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.001,
+   "comp_ci": [
+    2.531748749129404e-05,
+    0.005558924279826672
+   ],
+   "just_per_run": 1.999,
+   "restart_events_per_run": 1.001
+  },
+  "hddm": {
+   "fwer_own": 0.044,
+   "fwer_comp": 0.044,
+   "comp_ci": [
+    0.032149497010871435,
+    0.05862041920633091
+   ],
+   "just_per_run": 1.966,
+   "restart_events_per_run": 1.005
+  }
+ },
+ "ADVb_d4000": {
+  "runs": 1000,
+  "init_below_mean": 0.0,
+  "adwin": {
+   "fwer_own": 0.0,
+   "fwer_comp": 0.0,
+   "comp_ci": [
+    0.0,
+    0.003682083896865671
+   ],
+   "just_per_run": 2.0,
+   "restart_events_per_run": 1.0
+  },
+  "hddm": {
+   "fwer_own": 0.026,
+   "fwer_comp": 0.026,
+   "comp_ci": [
+    0.017052786345629425,
+    0.037865122478921445
+   ],
+   "just_per_run": 1.988,
+   "restart_events_per_run": 1.0
+  }
+ },
+ "HET0": {
+  "runs": 2000,
+  "init_below_mean": 2.55,
+  "adwin": {
+   "fwer_own": 0.0005,
+   "fwer_comp": 0.0005,
+   "comp_ci": [
+    1.2658823868557889e-05,
+    0.0027826398346589465
+   ],
+   "just_per_run": 0.0,
+   "restart_events_per_run": 0.0005
+  },
+  "hddm": {
+   "fwer_own": 0.2605,
+   "fwer_comp": 0.2615,
+   "comp_ci": [
+    0.24235150620679705,
+    0.2813500857875565
+   ],
+   "just_per_run": 0.14,
+   "restart_events_per_run": 0.406
+  }
+ },
+ "HET1": {
+  "runs": 2000,
+  "init_below_mean": 2.55,
+  "adwin": {
+   "fwer_own": 0.064,
+   "fwer_comp": 0.064,
+   "comp_ci": [
+    0.05366898766680718,
+    0.07563048087688592
+   ],
+   "just_per_run": 1.9585,
+   "restart_events_per_run": 1.9965
+  },
+  "hddm": {
+   "fwer_own": 0.2935,
+   "fwer_comp": 0.294,
+   "comp_ci": [
+    0.27409710241459556,
+    0.3145085267220647
+   ],
+   "just_per_run": 3.336,
+   "restart_events_per_run": 3.43
+  }
+ }
+}

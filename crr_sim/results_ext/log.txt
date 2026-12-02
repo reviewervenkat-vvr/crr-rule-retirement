@@ -1,0 +1,22 @@
+N0_m20_d0 68.0 s
+N4_m20_d0 95.9 s
+ALT_m20_nu0_d0 18.7 s
+ALT_m20_nu10000_d0 19.1 s
+N0_m20_d100 77.1 s
+N4_m20_d100 104.6 s
+ALT_m20_nu0_d100 19.9 s
+ALT_m20_nu10000_d100 20.0 s
+N0_m20_d1000 78.1 s
+N4_m20_d1000 105.7 s
+ALT_m20_nu0_d1000 20.2 s
+ALT_m20_nu10000_d1000 20.9 s
+SPLIT_m20_all 71.2 s
+SPLIT_m20_audit0.1 72.0 s
+SPLIT_m20_audit0.5 71.7 s
+SPLIT_m20_biased 73.9 s
+ALT_m20_nu0_q1 35.6 s
+ALT_m20_nu0_q0.5 37.5 s
+ALT_m20_nu0_q0.25 35.9 s
+ALT_m20_nu0_q0.1 35.2 s
+ALT_m20_nu0_q0.05 37.8 s
+done

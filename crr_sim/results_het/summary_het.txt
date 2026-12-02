@@ -1,0 +1,70 @@
+ADVa_d0 1000 init_below 0.0
+  modeA      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  cs         own 0.0010 comp 0.0010 [0.0000,0.0056] just/run 1.00 restarts/run 1.00
+  binomT     own 0.0000 comp 0.0050 [0.0016,0.0116] just/run 1.00 restarts/run 1.00
+  phT        own 0.0000 comp 1.0000 [0.9963,1.0000] just/run 1.00 restarts/run 2.00
+ADVa_d1000 1000 init_below 0.0
+  modeA      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  cs         own 0.0020 comp 0.0020 [0.0002,0.0072] just/run 1.00 restarts/run 1.00
+  binomT     own 0.0000 comp 0.0040 [0.0011,0.0102] just/run 1.01 restarts/run 1.00
+  phT        own 0.0000 comp 0.2530 [0.2263,0.2811] just/run 1.75 restarts/run 1.25
+ADVa_d2000 1000 init_below 0.0
+  modeA      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.03 restarts/run 1.00
+  cs         own 0.0010 comp 0.0010 [0.0000,0.0056] just/run 0.98 restarts/run 0.98
+  binomT     own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.02 restarts/run 1.00
+  phT        own 0.0000 comp 0.0040 [0.0011,0.0102] just/run 2.00 restarts/run 1.00
+ADVa_d4000 1000 init_below 0.0
+  modeA      own 0.0020 comp 0.0020 [0.0002,0.0072] just/run 1.00 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.15 restarts/run 1.00
+  cs         own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 0.50 restarts/run 0.50
+  binomT     own 0.0000 comp 0.0030 [0.0006,0.0087] just/run 1.04 restarts/run 1.00
+  phT        own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 2.00 restarts/run 1.00
+ADVb_d0 1000 init_below 0.0
+  modeA      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.00 restarts/run 1.00
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.01 restarts/run 1.00
+  cs         own 0.0010 comp 0.0010 [0.0000,0.0056] just/run 0.94 restarts/run 0.94
+  binomT     own 0.0000 comp 0.0030 [0.0006,0.0087] just/run 1.02 restarts/run 1.00
+  phT        own 0.0000 comp 0.9610 [0.9471,0.9721] just/run 1.00 restarts/run 1.96
+ADVb_d1000 1000 init_below 0.0
+  modeA      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.09 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0050 [0.0016,0.0116] just/run 1.09 restarts/run 1.00
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.23 restarts/run 1.00
+  cs         own 0.0020 comp 0.0020 [0.0002,0.0072] just/run 0.61 restarts/run 0.61
+  binomT     own 0.0000 comp 0.0090 [0.0041,0.0170] just/run 1.14 restarts/run 1.01
+  phT        own 0.0000 comp 0.0820 [0.0657,0.1008] just/run 1.90 restarts/run 1.08
+ADVb_d2000 1000 init_below 0.0
+  modeA      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.70 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0170 [0.0099,0.0271] just/run 1.70 restarts/run 1.02
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.72 restarts/run 1.00
+  cs         own 0.0010 comp 0.0010 [0.0000,0.0056] just/run 0.10 restarts/run 0.10
+  binomT     own 0.0000 comp 0.0050 [0.0016,0.0116] just/run 1.24 restarts/run 1.00
+  phT        own 0.0010 comp 0.0010 [0.0000,0.0056] just/run 2.00 restarts/run 1.00
+ADVb_d4000 1000 init_below 0.0
+  modeA      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 2.00 restarts/run 1.00
+  modeA_noR  own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 2.00 restarts/run 1.00
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 1.99 restarts/run 1.00
+  cs         own 0.0000 comp 0.0000 [0.0000,0.0037] just/run 0.01 restarts/run 0.01
+  binomT     own 0.0000 comp 0.0040 [0.0011,0.0102] just/run 1.46 restarts/run 1.00
+  phT        own 0.0010 comp 0.0010 [0.0000,0.0056] just/run 2.00 restarts/run 1.00
+HET0 2000 init_below 2.55
+  modeA      own 0.0005 comp 0.0005 [0.0000,0.0028] just/run 1.06 restarts/run 0.90
+  modeA_noR  own 0.0005 comp 0.0005 [0.0000,0.0028] just/run 1.10 restarts/run 0.94
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0018] just/run 0.61 restarts/run 0.53
+  cs         own 0.0015 comp 0.0015 [0.0003,0.0044] just/run 0.72 restarts/run 0.64
+  binomT     own 0.0020 comp 0.0020 [0.0005,0.0051] just/run 0.57 restarts/run 0.50
+  phT        own 0.0100 comp 0.0100 [0.0061,0.0154] just/run 0.00 restarts/run 0.01
+HET1 2000 init_below 2.55
+  modeA      own 0.0005 comp 0.0005 [0.0000,0.0028] just/run 4.91 restarts/run 4.26
+  modeA_noR  own 0.0005 comp 0.0025 [0.0008,0.0058] just/run 4.89 restarts/run 4.20
+  modeB      own 0.0000 comp 0.0000 [0.0000,0.0018] just/run 4.71 restarts/run 4.27
+  cs         own 0.0005 comp 0.0005 [0.0000,0.0028] just/run 1.80 restarts/run 1.55
+  binomT     own 0.0015 comp 0.0020 [0.0005,0.0051] just/run 4.36 restarts/run 3.86
+  phT        own 0.1645 comp 0.1645 [0.1485,0.1815] just/run 2.84 restarts/run 2.91

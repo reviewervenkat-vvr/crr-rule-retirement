@@ -1,0 +1,66 @@
+{
+ "delay": 1000,
+ "delay_mode": "label",
+ "select": "all",
+ "audit_q": 1.0,
+ "cell": "N4",
+ "m": 20,
+ "R": 2000,
+ "T": 20000,
+ "seed": 7104,
+ "tau": 0.8,
+ "alpha": 0.05,
+ "grid_k": [
+  0.05,
+  0.1,
+  0.2,
+  0.4
+ ],
+ "c": 0.5,
+ "W_bin": 100,
+ "ph": [
+  0.005,
+  50.0,
+  0.9999,
+  30
+ ],
+ "methods": {
+  "modeA": {
+   "runs_with_false": 14,
+   "rule_retirements": 14,
+   "rule_count": 40000,
+   "def_share": 0.010053050000000001,
+   "feedback": "modeA"
+  },
+  "modeB": {
+   "runs_with_false": 0,
+   "rule_retirements": 0,
+   "rule_count": 40000,
+   "def_share": 0.01004005,
+   "feedback": "modeA"
+  }
+ },
+ "mean_fires_per_rule": [
+  488.623,
+  10104.421,
+  245.0225,
+  1580.4405,
+  2153.075,
+  191.0165,
+  4214.42,
+  334.8045,
+  0.0,
+  97.0065,
+  363.3485,
+  4.2035,
+  0.0,
+  0.0255,
+  0.01,
+  0.002,
+  14.378,
+  0.0,
+  8.141,
+  0.001
+ ],
+ "seconds": 157.9
+}

@@ -1,0 +1,39 @@
+null cells: runs with a false retirement (2,000 runs)
+N0 d0 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N0 fixed100 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N0 geom100 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N0 fixed1000 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N0 geom1000 {'Mode A': '0.0145 [0.0097, 0.0208]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N0 label1000 {'Mode A': '0.0155 [0.0106, 0.0219]', 'Mode B-F': '0.0010 [0.0001, 0.0036]'}
+N4 d0 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+N4 fixed100 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+N4 geom100 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+N4 fixed1000 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+N4 geom1000 {'Mode A': '0.0065 [0.0035, 0.0111]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+N4 label1000 {'Mode A': '0.0070 [0.0038, 0.0117]', 'Mode B-F': '0.0000 [0.0000, 0.0018]'}
+
+single-rule scenario
+0 d0 Mode A retired 500 false 0 mean firings 268.5 shift mean/median/max (np.float64(0.0), 0.0, 0) neg 0 lost 0
+0 d0 Mode B-F retired 500 false 0 mean firings 473.6 shift mean/median/max (np.float64(0.0), 0.0, 0) neg 0 lost 0
+0 fixed100 Mode A retired 500 false 0 mean firings 292.7 shift mean/median/max (np.float64(100.0), 100.0, 100) neg 0 lost 0
+0 fixed100 Mode B-F retired 500 false 0 mean firings 497.4 shift mean/median/max (np.float64(100.0), 100.0, 100) neg 0 lost 0
+0 geom100 Mode A retired 500 false 0 mean firings 358.6 shift mean/median/max (np.float64(375.3), 352.0, 991) neg 0 lost 0
+0 geom100 Mode B-F retired 500 false 0 mean firings 563.2 shift mean/median/max (np.float64(377.2), 357.0, 1543) neg 0 lost 0
+0 fixed1000 Mode A retired 500 false 0 mean firings 507.4 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 0
+0 fixed1000 Mode B-F retired 500 false 0 mean firings 711.7 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 0
+0 geom1000 Mode A retired 500 false 0 mean firings 1574.4 shift mean/median/max (np.float64(5477.3), 5270.0, 12253) neg 0 lost 0
+0 geom1000 Mode B-F retired 500 false 0 mean firings 1867.5 shift mean/median/max (np.float64(5840.4), 5643.5, 16352) neg 0 lost 0
+0 label1000 Mode A retired 500 false 0 mean firings 507.4 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 0
+0 label1000 Mode B-F retired 500 false 0 mean firings 711.7 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 0
+10000 d0 Mode A retired 198 false 0 mean firings 2162.9 shift mean/median/max (np.float64(0.0), 0.0, 0) neg 0 lost 0
+10000 d0 Mode B-F retired 500 false 0 mean firings 464.2 shift mean/median/max (np.float64(0.0), 0.0, 0) neg 0 lost 0
+10000 fixed100 Mode A retired 187 false 0 mean firings 2175.5 shift mean/median/max (np.float64(100.0), 100.0, 100) neg 0 lost 11
+10000 fixed100 Mode B-F retired 500 false 0 mean firings 488.0 shift mean/median/max (np.float64(100.0), 100.0, 100) neg 0 lost 0
+10000 geom100 Mode A retired 148 false 0 mean firings 2190.0 shift mean/median/max (np.float64(354.5), 335.5, 760) neg 0 lost 50
+10000 geom100 Mode B-F retired 500 false 0 mean firings 553.1 shift mean/median/max (np.float64(374.8), 348.0, 928) neg 0 lost 0
+10000 fixed1000 Mode A retired 78 false 0 mean firings 2220.6 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 120
+10000 fixed1000 Mode B-F retired 500 false 0 mean firings 701.9 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 0
+10000 geom1000 Mode A retired 1 false 0 mean firings 2304.0 shift mean/median/max (np.float64(4450.0), 4450.0, 4450) neg 0 lost 197
+10000 geom1000 Mode B-F retired 458 false 0 mean firings 1844.0 shift mean/median/max (np.float64(5831.6), 5765.5, 8625) neg 0 lost 42
+10000 label1000 Mode A retired 78 false 0 mean firings 2220.6 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 120
+10000 label1000 Mode B-F retired 500 false 0 mean firings 701.9 shift mean/median/max (np.float64(1000.0), 1000.0, 1000) neg 0 lost 0

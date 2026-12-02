@@ -1,0 +1,66 @@
+{
+ "delay": 1000,
+ "delay_mode": "geom",
+ "select": "all",
+ "audit_q": 1.0,
+ "cell": "N4",
+ "m": 20,
+ "R": 2000,
+ "T": 20000,
+ "seed": 7104,
+ "tau": 0.8,
+ "alpha": 0.05,
+ "grid_k": [
+  0.05,
+  0.1,
+  0.2,
+  0.4
+ ],
+ "c": 0.5,
+ "W_bin": 100,
+ "ph": [
+  0.005,
+  50.0,
+  0.9999,
+  30
+ ],
+ "methods": {
+  "modeA": {
+   "runs_with_false": 13,
+   "rule_retirements": 13,
+   "rule_count": 40000,
+   "def_share": 0.01005,
+   "feedback": "modeA"
+  },
+  "modeB": {
+   "runs_with_false": 0,
+   "rule_retirements": 0,
+   "rule_count": 40000,
+   "def_share": 0.010039375,
+   "feedback": "modeA"
+  }
+ },
+ "mean_fires_per_rule": [
+  488.5865,
+  10105.762,
+  245.018,
+  1580.358,
+  2151.942,
+  191.005,
+  4214.7335,
+  334.7915,
+  0.0,
+  96.9535,
+  363.165,
+  4.154,
+  0.0,
+  0.0195,
+  0.0095,
+  0.0015,
+  14.365,
+  0.0,
+  8.1345,
+  0.001
+ ],
+ "seconds": 158.3
+}

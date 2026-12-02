@@ -1,0 +1,1 @@
+RQ4_nu0_a0.05_k0.4_modeA-modeB-modeM-modeMs-modeB_noR-modeM_noR-modeMs_noR-modeBR2000-modeBR5000-modeA_noR 123.1 s
